@@ -1,0 +1,28 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-2100",
+  "models": [
+    "GPT-6 (Codex)"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-28T13:03:00Z",
+  "ended": "2026-12-28T15:06:21Z",
+  "events": 688,
+  "events_with_time": 688,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Partial extract through this checkpoint. Selected original Codex responses, research calls, compiler diagnostics and numerical results, with original timestamps. No retiming or reconstruction.",
+    "Excluded user/environment context, private or non-public messages, account UI, unrelated setup, sensitive data, session handling, tool metadata, repeated file inspections and many external or task-package outputs. Other long outputs may be shortened. Local user and home strings masked.",
+    "Source digest in this manifest covers the selection. A separate local record preserves the original session prefix digest and record count."
+  ],
+  "removed": {},
+  "sources": [
+    {
+      "file": "selected.jsonl",
+      "sha256": "04b48da63f1ee1607b31b824f2ea0078bc6d451527c1b0f96e822dced1d51230",
+      "records": 688
+    }
+  ]
+}
